@@ -6,7 +6,7 @@
 
 [![리바이어던과 싸우는 마지막 방어전](docs/video/preview.webp)](https://leebyungwook1016-pixel.github.io/salvage-dome/video/highlight.mp4)
 
-**영상:** [1분 하이라이트](https://leebyungwook1016-pixel.github.io/salvage-dome/video/highlight.mp4) · [한 판 전체, 4분 49초](https://leebyungwook1016-pixel.github.io/salvage-dome/video/full-run.mp4) (둘 다 소리 없음)
+**영상:** [1분 하이라이트](https://leebyungwook1016-pixel.github.io/salvage-dome/video/highlight.mp4) · [한 판 전체, 4분 49초](https://leebyungwook1016-pixel.github.io/salvage-dome/video/full-run.mp4)
 
 | | |
 |---|---|
@@ -41,7 +41,11 @@
 
 ## 직접 해 보고 고친 것
 
-플레이 영상을 찍어 돌려 보면서 거슬리는 것을 찾아 고쳤습니다.
+봇으로 시험하고, 플레이 영상을 찍어 돌려 보면서 문제를 찾아 고쳤습니다.
+
+### 문간에 끼던 짐: 최대 314초에서 2.4초로
+
+끌고 가던 짐이 문 모서리에 걸려 빠지지 않았습니다. 한 판이 60초라 한 번 걸리면 그 판을 잃는 문제였습니다. 자동으로 플레이하는 봇에게 짐을 1~3개씩 끌고 600초씩, 7가지 조건으로 다니게 해 걸리는 곳을 찾았습니다. 줄이 모서리에 감기고 풀리는 방식을 바꾸고, 2초쯤 붙잡히면 빠져나오게 했습니다. 대신 그 순간 짐이 벽 모서리를 잠깐 통과합니다.
 
 ### 보스를 다시 만들다
 
@@ -78,7 +82,7 @@
 
 ![첫 버전](docs/img/01-first-version.jpg)
 
-자동으로 플레이하는 봇을 만들어 짐이 벽에 끼는 시간, 해치 정산, 다시 하기를 시험했습니다. 문간에서 최대 314초 끼던 짐을 최대 2.4초로 줄였습니다.
+자동으로 플레이하는 봇을 만들어 짐이 걸리는 시간, 해치 정산, 다시 하기를 시험했습니다.
 
 화면은 눌러 볼 수 있는 시안을 따로 만들어 고친 뒤 게임에 넣었습니다. 아래는 시안이라 지금 게임과 조금 다릅니다.
 
